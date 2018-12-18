@@ -144,4 +144,11 @@ add(...nums)
 //////////////////////////
 # TDD in JS
 * better for bottom line because it decreases the cost of maintenance
+* genericize as you go so that things get simpler over time
+* cheaper to do TDD after about a month
+1) reproducible builds
+2) test-driven development
+3) refactoring and evolutionary design
+4) KISS principle
+
 
