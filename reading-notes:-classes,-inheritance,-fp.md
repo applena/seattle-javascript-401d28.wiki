@@ -14,3 +14,12 @@
     *More flexible
 5) Stamps
   * Stamps are composable factory functions.
+6) Descriptor
+A descriptor contains:
+
+`methods` — A set of methods that will be added to the object’s delegate prototype.
+`properties` — A set of properties that will be added to new object instances by assignment.
+`initializers` — An array of functions that will run in sequence. Stamp details and arguments get passed to initializers.
+`staticProperties` — A set of static properties that will be copied by assignment to the stamp.
+////////////////////////
+# functional programming
