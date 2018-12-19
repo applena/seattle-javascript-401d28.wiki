@@ -23,3 +23,8 @@ A descriptor contains:
 `staticProperties` — A set of static properties that will be copied by assignment to the stamp.
 ////////////////////////
 # functional programming
+*  console has a function viewHTML that can be used to look at HTML documents.
+/////////////////
+# You don't know JS - OBJECT PROTOTYPES and THIS
+## i took written notes on this prior to the start of class
+//////////////////
