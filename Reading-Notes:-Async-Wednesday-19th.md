@@ -45,3 +45,11 @@ ex: setTimeout(() => console.log("Tick"), 500);
   * just like .then(), it returns a new Promise which resolves to the original promise's value or the result of the .catch() handler
 
 * .then() also accepts a reject handler as a second argument
+
+* to build an async loop, we use a recursive function
+  * try() => makes a single attempt to send a request and sets a timeout so that if no response in that time, starts on the next attempt or rejects the promise
+
+# Promise.all()
+* returns a promise that waits for all of the promises in an array to resolve and then produces an array of responses to those promises
+
+////////////YDKJS - Async & Performance////////////
