@@ -59,3 +59,14 @@ steps to transverse a node:
 					Current.Next <-- newNode
 
 				Current <-- Current.Next;	
+
+///////////////////////////////
+# What is Linked List Anyway?
+* data structures = ways to organize data: variables, arrays, hashes, objects...
+* linked lists are linear data structures - there is a sequence and order to how they are constructed - order matters
+* non-linear structures are hashes(dictionaries), trees and graphs - order doesn't matter
+## memory matters
+* arrays need contiguous memory whereas linked lists can go anywhere
+* arrays are static data structures while linked lists are dynamic data structures
+* static = needs all of its resources to be allocated when the struture is created
+* circular linked list = doesn't end with a null but has a tail node
