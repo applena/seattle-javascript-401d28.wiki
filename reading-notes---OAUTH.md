@@ -1,5 +1,8 @@
 # OAuth 2 Simplified
 https://aaronparecki.com/oauth-2-simplified/
+google OAuth docs: https://developers.google.com/identity/protocols/OAuth2
+using OAuth for web server apps: https://developers.google.com/identity/protocols/OAuth2WebServer
+Open ID connect: https://developers.google.com/identity/protocols/OpenIDConnect
 
 ## Roles
 ### The Third-Party Application: "client"
