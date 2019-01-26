@@ -52,3 +52,12 @@ O(1)
 
 * getHash() 
 - accept a key as a string, conduct the hash and then return the index of the array where the key/value should be placed
+
+# what is a hashtable
+https://www.youtube.com/watch?v=MfhjkfocRR0
+
+# basics of hash tables
+https://www.hackerearth.com/practice/data-structures/hash-tables/basics-of-hash-tables/tutorial/
+
+# hash table wiki
+https://en.wikipedia.org/wiki/Hash_table
