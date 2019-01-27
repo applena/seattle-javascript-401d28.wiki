@@ -47,3 +47,36 @@ https://airbnb.io/enzyme/docs/api/render.html
 
 * uses a third party: Cheerio
 
+#Snapshot Testing
+https://jestjs.io/docs/en/snapshot-testing
+
+* useful for when you want to ensure your UL does not change unexpectedly
+
+* renders an app - takes a snapshot - compares it to a referenc snapshot file stored alongside the test
+- test will fail if they don't match
+
+# React Continuous deployments with AWS code pipeline
+https://medium.com/@jeffreyrussom/react-continuous-deployments-with-aws-codepipeline-f5034129ff0e
+
+## setting up your react app
+1) install it
+```
+$ npm install -g create-react-app
+$ create-react-app my-shiny-app
+```
+
+* npm start on local host
+
+2) create a get repo for the code
+```
+$ git init
+$ git add .
+$ git commit -m "Initial commit"
+$ git remote add origin git@github.com:qswitcher/my-shiny-app.git
+$ git push -u origin master
+```
+
+# How to continuously deploy a static website in style using GitHub and AWS
+https://medium.freecodecamp.org/how-to-continuously-deploy-a-static-website-in-style-using-github-and-aws-3df7ecb58d9c
+
+
